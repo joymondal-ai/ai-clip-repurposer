@@ -1,0 +1,4 @@
+anthropic>=0.75
+imageio-ffmpeg>=0.5
+# Optional: local transcription when you have no .srt file
+# faster-whisper>=1.1
